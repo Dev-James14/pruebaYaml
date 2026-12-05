@@ -1,0 +1,11 @@
+name: Flujonuevo
+on: 
+    push:
+        branches: ["main"]
+jobs:
+    build:
+        runs-on: ubuntu-latest
+        #aqui se inicia los pasos de los jobs o trabajo
+        steps:
+            - name: "mostrar mensajes iniciales"
+            - run: echo "hola mundo"
