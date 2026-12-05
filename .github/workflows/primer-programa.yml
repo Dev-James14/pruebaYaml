@@ -8,4 +8,4 @@ jobs:
         #aqui se inicia los pasos de los jobs o trabajo
         steps:
             - name: "mostrar mensajes iniciales"
-            - run: echo "hola mundo"
+              run: echo "hola mundo"
