@@ -10,3 +10,7 @@ jobs:
         steps:
             - name: "mostrar mensajes iniciales"
               run: echo "hola mundo"
+            - name: "Varables de entorno"
+              run: echo "la plataforma utilizada es ${{env.platform}}"
+                   echo "la plataforma utilizada es ${{env.region}}"
+              
