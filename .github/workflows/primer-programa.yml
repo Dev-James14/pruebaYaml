@@ -5,12 +5,16 @@ on:
     workflow_dispatch: 
 jobs:
     build:
+        env:
+            platform: aws
+            region : latinoameria
         runs-on: ubuntu-latest
         #aqui se inicia los pasos de los jobs o trabajo
         steps:
             - name: "mostrar mensajes iniciales"
               run: echo "hola mundo"
-            - name: "Varables de entorno"
+            - name: "Variables de entorno"
+              if: ${{ env.platform =='Google'}}
               run: | 
                    echo "la plataforma utilizada es ${{env.platform}}"
                    echo "la plataforma utilizada es ${{env.region}}"
