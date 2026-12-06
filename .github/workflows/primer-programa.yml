@@ -17,5 +17,5 @@ jobs:
               if: ${{ env.platform =='aws'}}
               run: | 
                    echo "la plataforma utilizada es ${{env.platform}}"
-                   echo "la plataforma utilizada es ${{env.region}}"
+                   echo "la region utilizada es ${{env.region}}"
               
